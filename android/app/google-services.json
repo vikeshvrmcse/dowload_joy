@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "273085068036",
+    "project_id": "downloadjoy-dc4f1",
+    "storage_bucket": "downloadjoy-dc4f1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:273085068036:android:bdf8101c3db4503dd81651",
+        "android_client_info": {
+          "package_name": "com.vmcs.clone.zilly_funny_clone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDm8shyA0FVgQ63GdbjLNWQMuBuSIvNUic"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
